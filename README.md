@@ -306,12 +306,12 @@ fetched from nasa can say `nasajohnson`; `coauthor_producers` lists everyone.
 
 <!-- fields:start -->
 <details>
-<summary>All 44 fields, with type and description</summary>
+<summary>All 46 fields, with type and description</summary>
 
 Regenerated every week from the dataset schema, via
 `client.datasets.instagram_posts.get_metadata()`, so it cannot go stale. A
 post carries the fields that apply to it; the sample file has 34
-of these 44.
+of these 46.
 
 | field | type | description |
 | --- | --- | --- |
@@ -359,6 +359,8 @@ of these 44.
 | `audio_url` | url | Direct URL of the audio track used in the post |
 | `thumbnail_array` | array | Deprecated: array of thumbnail URLs for the post media |
 | `country` | text | Some profiles are restricted by location. Please set the country code in Alpha-2 format |
+| `profile_image_link_ag` | url | Direct URL of the Instagram profile image of the post owner. This URL may expire due to Instagram policy |
+| `thumbnail_ag` | url | Direct URL of the post's display image or video thumbnail. This URL may expire due to Instagram policy |
 
 </details>
 <!-- fields:end -->
