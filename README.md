@@ -224,6 +224,9 @@ with SyncBrightDataClient(auto_create_zones=False) as client:
         timeout=420,
     )
     for post in result.data:
+        if "error" in post:
+            print("error row:", post["error"])
+            continue
         print(post["date_posted"], post["content_type"], post["url"])
 ```
 
