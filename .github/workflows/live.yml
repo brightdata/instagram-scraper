@@ -335,6 +335,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          # The tip of main, not this run's commit, so a re-run replaces the
+          # badge line instead of conflicting with an earlier attempt's edit.
+          ref: main
       - name: Rewrite one badge line, commit only if it changed
         env:
           GH_TOKEN: ${{ github.token }}
